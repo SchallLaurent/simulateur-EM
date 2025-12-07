@@ -1,0 +1,1478 @@
+{
+  "categories": [
+    {
+      "id": "maison",
+      "nom": "Maison",
+      "description": "Dépenses liées à l'habitation",
+      "variations": [
+        {
+          "id": "maison_100",
+          "nom": "Maison 100m²",
+          "surface": 100,
+          "depenses_mensuelles": [
+            {
+              "nom": "Électricité",
+              "montant": 85,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Eau",
+              "montant": 45,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Chauffage (gaz)",
+              "montant": 95,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Internet/Téléphone",
+              "montant": 40,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Assurance habitation",
+              "montant": 35,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Taxe foncière",
+              "montant": 120,
+              "unite": "€/mois",
+              "note": "Moyenne annuelle répartie sur 12 mois"
+            },
+            {
+              "nom": "Taxe d'habitation",
+              "montant": 0,
+              "unite": "€/mois",
+              "note": "Supprimée pour résidence principale"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "Provision pour imprévus"
+            },
+            {
+              "nom": "Femme de ménage",
+              "montant": 0,
+              "unite": "€/mois",
+              "note": "Optionnel"
+            }
+          ],
+          "total_mensuel": 520
+        },
+        {
+          "id": "maison_200",
+          "nom": "Maison 200m²",
+          "surface": 200,
+          "depenses_mensuelles": [
+            {
+              "nom": "Électricité",
+              "montant": 140,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Eau",
+              "montant": 70,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Chauffage (gaz)",
+              "montant": 165,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Internet/Téléphone",
+              "montant": 45,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Assurance habitation",
+              "montant": 55,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Taxe foncière",
+              "montant": 200,
+              "unite": "€/mois",
+              "note": "Moyenne annuelle répartie sur 12 mois"
+            },
+            {
+              "nom": "Taxe d'habitation",
+              "montant": 0,
+              "unite": "€/mois",
+              "note": "Supprimée pour résidence principale"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 180,
+              "unite": "€/mois",
+              "note": "Provision pour imprévus"
+            },
+            {
+              "nom": "Femme de ménage",
+              "montant": 180,
+              "unite": "€/mois",
+              "note": "2x par semaine"
+            },
+            {
+              "nom": "Jardinier",
+              "montant": 120,
+              "unite": "€/mois",
+              "note": "Entretien jardin"
+            }
+          ],
+          "total_mensuel": 1155
+        },
+        {
+          "id": "maison_400",
+          "nom": "Maison 400m²",
+          "surface": 400,
+          "depenses_mensuelles": [
+            {
+              "nom": "Électricité",
+              "montant": 250,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Eau",
+              "montant": 120,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Chauffage (gaz)",
+              "montant": 320,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Internet/Téléphone",
+              "montant": 60,
+              "unite": "€/mois",
+              "note": "Fibre premium"
+            },
+            {
+              "nom": "Assurance habitation",
+              "montant": 95,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Taxe foncière",
+              "montant": 350,
+              "unite": "€/mois",
+              "note": "Moyenne annuelle répartie sur 12 mois"
+            },
+            {
+              "nom": "Taxe d'habitation",
+              "montant": 0,
+              "unite": "€/mois",
+              "note": "Supprimée pour résidence principale"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 350,
+              "unite": "€/mois",
+              "note": "Provision pour imprévus"
+            },
+            {
+              "nom": "Femme de ménage",
+              "montant": 400,
+              "unite": "€/mois",
+              "note": "4x par semaine"
+            },
+            {
+              "nom": "Jardinier",
+              "montant": 280,
+              "unite": "€/mois",
+              "note": "Entretien jardin + piscine"
+            },
+            {
+              "nom": "Système de sécurité",
+              "montant": 80,
+              "unite": "€/mois",
+              "note": "Alarme + télésurveillance"
+            }
+          ],
+          "total_mensuel": 2305
+        }
+      ]
+    },
+    {
+      "id": "voiture",
+      "nom": "Voiture",
+      "description": "Dépenses liées au véhicule",
+      "variations": [
+        {
+          "id": "voiture_normale",
+          "nom": "Voiture Normale",
+          "exemple": "Renault Clio, Peugeot 208",
+          "depenses_mensuelles": [
+            {
+              "nom": "Assurance",
+              "montant": 65,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 150,
+              "unite": "€/mois",
+              "note": "Basé sur 1000 km/mois"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 80,
+              "unite": "€/mois",
+              "note": "Provision annuelle répartie"
+            },
+            {
+              "nom": "Contrôle technique",
+              "montant": 7,
+              "unite": "€/mois",
+              "note": "Environ 85€ tous les 2 ans"
+            },
+            {
+              "nom": "Parking/Stationnement",
+              "montant": 0,
+              "unite": "€/mois",
+              "note": "Variable selon localisation"
+            },
+            {
+              "nom": "Lavage",
+              "montant": 20,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 322
+        },
+        {
+          "id": "voiture_luxe",
+          "nom": "Voiture Luxe",
+          "exemple": "BMW Série 3, Audi A4, Mercedes Classe C",
+          "depenses_mensuelles": [
+            {
+              "nom": "Assurance",
+              "montant": 120,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 220,
+              "unite": "€/mois",
+              "note": "Basé sur 1000 km/mois"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 200,
+              "unite": "€/mois",
+              "note": "Pièces et main d'œuvre premium"
+            },
+            {
+              "nom": "Contrôle technique",
+              "montant": 10,
+              "unite": "€/mois",
+              "note": "Environ 120€ tous les 2 ans"
+            },
+            {
+              "nom": "Parking/Stationnement",
+              "montant": 80,
+              "unite": "€/mois",
+              "note": "Parking sécurisé recommandé"
+            },
+            {
+              "nom": "Lavage premium",
+              "montant": 50,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 680
+        },
+        {
+          "id": "voiture_grand_luxe",
+          "nom": "Voiture Grand Luxe",
+          "exemple": "Porsche, BMW Série 7, Mercedes Classe S",
+          "depenses_mensuelles": [
+            {
+              "nom": "Assurance",
+              "montant": 250,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 400,
+              "unite": "€/mois",
+              "note": "Basé sur 1000 km/mois, essence premium"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 450,
+              "unite": "€/mois",
+              "note": "Concession officielle, pièces premium"
+            },
+            {
+              "nom": "Contrôle technique",
+              "montant": 15,
+              "unite": "€/mois",
+              "note": "Environ 180€ tous les 2 ans"
+            },
+            {
+              "nom": "Parking/Stationnement",
+              "montant": 150,
+              "unite": "€/mois",
+              "note": "Parking sécurisé premium"
+            },
+            {
+              "nom": "Lavage premium + detailing",
+              "montant": 120,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Extension garantie",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "Garantie constructeur étendue"
+            }
+          ],
+          "total_mensuel": 1485
+        }
+      ]
+    },
+    {
+      "id": "animal",
+      "nom": "Animal de compagnie",
+      "description": "Dépenses liées aux animaux",
+      "variations": [
+        {
+          "id": "chat",
+          "nom": "Chat",
+          "depenses_mensuelles": [
+            {
+              "nom": "Nourriture",
+              "montant": 40,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Litière",
+              "montant": 20,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Vétérinaire",
+              "montant": 30,
+              "unite": "€/mois",
+              "note": "Provision annuelle répartie"
+            },
+            {
+              "nom": "Assurance animale",
+              "montant": 15,
+              "unite": "€/mois",
+              "note": "Optionnel"
+            },
+            {
+              "nom": "Accessoires/Jouets",
+              "montant": 10,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 115
+        },
+        {
+          "id": "chien_petit",
+          "nom": "Chien (petit/moyen)",
+          "exemple": "< 20kg",
+          "depenses_mensuelles": [
+            {
+              "nom": "Nourriture",
+              "montant": 60,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Vétérinaire",
+              "montant": 40,
+              "unite": "€/mois",
+              "note": "Provision annuelle répartie"
+            },
+            {
+              "nom": "Assurance animale",
+              "montant": 25,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Toilettage",
+              "montant": 35,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Accessoires/Jouets",
+              "montant": 20,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Antiparasitaires",
+              "montant": 15,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 195
+        },
+        {
+          "id": "chien_grand",
+          "nom": "Chien (grand)",
+          "exemple": "> 20kg",
+          "depenses_mensuelles": [
+            {
+              "nom": "Nourriture",
+              "montant": 100,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Vétérinaire",
+              "montant": 60,
+              "unite": "€/mois",
+              "note": "Provision annuelle répartie"
+            },
+            {
+              "nom": "Assurance animale",
+              "montant": 35,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Toilettage",
+              "montant": 50,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Accessoires/Jouets",
+              "montant": 25,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Antiparasitaires",
+              "montant": 20,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 290
+        }
+      ]
+    },
+    {
+      "id": "enfant",
+      "nom": "Enfant",
+      "description": "Dépenses liées aux enfants par tranche d'âge",
+      "variations": [
+        {
+          "id": "bebe",
+          "nom": "Bébé (0-3 ans)",
+          "depenses_mensuelles": [
+            {
+              "nom": "Couches",
+              "montant": 50,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Nourriture (lait, petits pots)",
+              "montant": 80,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Vêtements",
+              "montant": 40,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Produits d'hygiène",
+              "montant": 30,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Crèche/Nounou",
+              "montant": 400,
+              "unite": "€/mois",
+              "note": "Après aides CAF"
+            },
+            {
+              "nom": "Santé (pédiatre, pharmacie)",
+              "montant": 25,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Jouets/Équipement",
+              "montant": 30,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 655
+        },
+        {
+          "id": "enfant_primaire",
+          "nom": "Enfant primaire (3-11 ans)",
+          "depenses_mensuelles": [
+            {
+              "nom": "Nourriture",
+              "montant": 120,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Vêtements",
+              "montant": 50,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "École (cantine, fournitures)",
+              "montant": 80,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Activités extrascolaires",
+              "montant": 60,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Garde périscolaire",
+              "montant": 150,
+              "unite": "€/mois",
+              "note": "Si applicable"
+            },
+            {
+              "nom": "Santé",
+              "montant": 20,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Loisirs/Jouets",
+              "montant": 40,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 520
+        },
+        {
+          "id": "adolescent",
+          "nom": "Adolescent (11-18 ans)",
+          "depenses_mensuelles": [
+            {
+              "nom": "Nourriture",
+              "montant": 200,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Vêtements/Chaussures",
+              "montant": 80,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Collège/Lycée (cantine, fournitures)",
+              "montant": 100,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Activités/Sports",
+              "montant": 80,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Argent de poche",
+              "montant": 50,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Téléphone/Forfait",
+              "montant": 25,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Santé (orthodontie incluse)",
+              "montant": 60,
+              "unite": "€/mois",
+              "note": "Provision"
+            },
+            {
+              "nom": "Loisirs/Sorties",
+              "montant": 50,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 645
+        }
+      ]
+    },
+    {
+      "id": "salle_sport",
+      "nom": "Abonnement salle de sport",
+      "description": "Dépenses liées au sport",
+      "variations": [
+        {
+          "id": "basique",
+          "nom": "Salle basique",
+          "exemple": "Basic Fit, Keep Cool",
+          "depenses_mensuelles": [
+            {
+              "nom": "Abonnement",
+              "montant": 25,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Équipement sportif",
+              "montant": 15,
+              "unite": "€/mois",
+              "note": "Vêtements, accessoires"
+            }
+          ],
+          "total_mensuel": 40
+        },
+        {
+          "id": "premium",
+          "nom": "Salle premium",
+          "exemple": "CMG, Fitness Park Premium",
+          "depenses_mensuelles": [
+            {
+              "nom": "Abonnement",
+              "montant": 60,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Cours collectifs premium",
+              "montant": 30,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Équipement sportif",
+              "montant": 25,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Compléments alimentaires",
+              "montant": 40,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 155
+        },
+        {
+          "id": "luxe",
+          "nom": "Salle luxe + coach",
+          "exemple": "L'Usine, clubs privés",
+          "depenses_mensuelles": [
+            {
+              "nom": "Abonnement premium",
+              "montant": 150,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Coach personnel",
+              "montant": 200,
+              "unite": "€/mois",
+              "note": "2 séances/semaine"
+            },
+            {
+              "nom": "Équipement sportif haut de gamme",
+              "montant": 50,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Compléments alimentaires",
+              "montant": 80,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Spa/Récupération",
+              "montant": 70,
+              "unite": "€/mois"
+            }
+          ],
+          "total_mensuel": 550
+        }
+      ]
+    },
+    {
+      "id": "services_abonnements",
+      "nom": "Services & Abonnements",
+      "description": "Dépenses liées aux abonnements et services du foyer",
+      "variations": [
+        {
+          "id": "basique",
+          "nom": "Profil Basique",
+          "depenses_mensuelles": [
+            {
+              "nom": "Box internet",
+              "montant": 30,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Forfait téléphone",
+              "montant": 15,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Streaming",
+              "montant": 15,
+              "unite": "€/mois",
+              "note": "1 service (Netflix ou Spotify)"
+            }
+          ],
+          "total_mensuel": 60
+        },
+        {
+          "id": "standard",
+          "nom": "Profil Standard",
+          "depenses_mensuelles": [
+            {
+              "nom": "Box internet",
+              "montant": 42,
+              "unite": "€/mois",
+              "note": "Fibre"
+            },
+            {
+              "nom": "Forfait téléphone",
+              "montant": 21,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Streaming",
+              "montant": 35,
+              "unite": "€/mois",
+              "note": "Netflix + Spotify"
+            },
+            {
+              "nom": "Service de ménage",
+              "montant": 150,
+              "unite": "€/mois",
+              "note": "1x par semaine"
+            }
+          ],
+          "total_mensuel": 248
+        },
+        {
+          "id": "premium",
+          "nom": "Profil Premium",
+          "depenses_mensuelles": [
+            {
+              "nom": "Box internet",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Fibre premium multi-devices"
+            },
+            {
+              "nom": "Forfait téléphone",
+              "montant": 30,
+              "unite": "€/mois",
+              "note": "Illimité premium"
+            },
+            {
+              "nom": "Streaming",
+              "montant": 83,
+              "unite": "€/mois",
+              "note": "Netflix, Disney+, OCS, Spotify, Amazon Prime"
+            },
+            {
+              "nom": "Service de ménage",
+              "montant": 375,
+              "unite": "€/mois",
+              "note": "2-3x par semaine"
+            },
+            {
+              "nom": "Abonnements pro",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Cloud, VPN, logiciels"
+            }
+          ],
+          "total_mensuel": 588
+        }
+      ]
+    },
+    {
+      "id": "alimentaire",
+      "nom": "Alimentaire",
+      "description": "Dépenses liées aux courses alimentaires",
+      "variations": [
+        {
+          "id": "personne_seule",
+          "nom": "Personne seule",
+          "depenses_mensuelles": [
+            {
+              "nom": "Courses alimentaires",
+              "montant": 250,
+              "unite": "€/mois",
+              "note": "Supermarché + produits frais"
+            }
+          ],
+          "total_mensuel": 250
+        },
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "depenses_mensuelles": [
+            {
+              "nom": "Courses alimentaires",
+              "montant": 400,
+              "unite": "€/mois",
+              "note": "Supermarché + produits frais"
+            }
+          ],
+          "total_mensuel": 400
+        },
+        {
+          "id": "famille",
+          "nom": "Famille (4 personnes)",
+          "depenses_mensuelles": [
+            {
+              "nom": "Courses alimentaires",
+              "montant": 600,
+              "unite": "€/mois",
+              "note": "Supermarché + produits frais"
+            }
+          ],
+          "total_mensuel": 600
+        }
+      ]
+    },
+    {
+      "id": "loisirs_divers",
+      "nom": "Loisirs & Divers",
+      "description": "Dépenses pour les loisirs, cadeaux et développement",
+      "variations": [
+        {
+          "id": "economique",
+          "nom": "Budget Économique",
+          "depenses_mensuelles": [
+            {
+              "nom": "Divers & cadeaux",
+              "montant": 80,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Dev & informatique",
+              "montant": 30,
+              "unite": "€/mois",
+              "note": "Formations, domaines, outils"
+            }
+          ],
+          "total_mensuel": 110
+        },
+        {
+          "id": "modere",
+          "nom": "Budget Modéré",
+          "depenses_mensuelles": [
+            {
+              "nom": "Divers & cadeaux",
+              "montant": 150,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Dev & informatique",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "Formations, domaines, outils, matériel"
+            },
+            {
+              "nom": "Sorties/Culture",
+              "montant": 80,
+              "unite": "€/mois",
+              "note": "Cinéma, restaurants, événements"
+            }
+          ],
+          "total_mensuel": 330
+        },
+        {
+          "id": "eleve",
+          "nom": "Budget Élevé",
+          "depenses_mensuelles": [
+            {
+              "nom": "Divers & cadeaux",
+              "montant": 200,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Dev & informatique",
+              "montant": 200,
+              "unite": "€/mois",
+              "note": "Formations premium, licences, matériel"
+            },
+            {
+              "nom": "Sorties/Culture",
+              "montant": 150,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Hobbies",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "Gaming, collections, matériel"
+            }
+          ],
+          "total_mensuel": 650
+        }
+      ]
+    },
+    {
+      "id": "sante_prevoyance",
+      "nom": "Santé & Prévoyance",
+      "description": "Dépenses de santé, mutuelle et assurances prévoyance",
+      "variations": [
+        {
+          "id": "basique",
+          "nom": "Couverture Basique",
+          "depenses_mensuelles": [
+            {
+              "nom": "Mutuelle",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Complémentaire santé de base"
+            },
+            {
+              "nom": "Frais médicaux non remboursés",
+              "montant": 20,
+              "unite": "€/mois",
+              "note": "Provision"
+            }
+          ],
+          "total_mensuel": 70
+        },
+        {
+          "id": "intermediaire",
+          "nom": "Couverture Intermédiaire",
+          "depenses_mensuelles": [
+            {
+              "nom": "Mutuelle",
+              "montant": 80,
+              "unite": "€/mois",
+              "note": "Bonne couverture"
+            },
+            {
+              "nom": "Frais médicaux non remboursés",
+              "montant": 30,
+              "unite": "€/mois",
+              "note": "Dentaire, optique, ostéo"
+            },
+            {
+              "nom": "Assurance prévoyance",
+              "montant": 15,
+              "unite": "€/mois",
+              "note": "Base décès/invalidité"
+            }
+          ],
+          "total_mensuel": 125
+        },
+        {
+          "id": "complete",
+          "nom": "Couverture Complète",
+          "depenses_mensuelles": [
+            {
+              "nom": "Mutuelle premium",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "Couverture étendue"
+            },
+            {
+              "nom": "Frais médicaux non remboursés",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Médecines douces, dentaire premium"
+            },
+            {
+              "nom": "Assurance prévoyance",
+              "montant": 40,
+              "unite": "€/mois",
+              "note": "Décès/invalidité/ITT complète"
+            },
+            {
+              "nom": "Activités bien-être",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Kiné, ostéo, massage"
+            }
+          ],
+          "total_mensuel": 240
+        }
+      ]
+    },
+    {
+      "id": "voyages_vacances",
+      "nom": "Voyages & Vacances",
+      "description": "Budget annuel pour les vacances et voyages",
+      "variations": [
+        {
+          "id": "economique",
+          "nom": "Budget Économique",
+          "depenses_mensuelles": [
+            {
+              "nom": "Provision vacances",
+              "montant": 150,
+              "unite": "€/mois",
+              "note": "1 800€/an - Vacances en France, camping/location"
+            }
+          ],
+          "total_mensuel": 150
+        },
+        {
+          "id": "confort",
+          "nom": "Budget Confort",
+          "depenses_mensuelles": [
+            {
+              "nom": "Provision vacances",
+              "montant": 300,
+              "unite": "€/mois",
+              "note": "3 600€/an - Mix France/Europe, hôtels"
+            }
+          ],
+          "total_mensuel": 300
+        },
+        {
+          "id": "luxe",
+          "nom": "Budget Luxe",
+          "depenses_mensuelles": [
+            {
+              "nom": "Provision vacances",
+              "montant": 500,
+              "unite": "€/mois",
+              "note": "6 000€/an - Voyages lointains, hôtels premium"
+            }
+          ],
+          "total_mensuel": 500
+        }
+      ]
+    },
+    {
+      "id": "mobilier_decoration",
+      "nom": "Mobilier & Décoration",
+      "description": "Budget pour l'aménagement et la décoration du logement",
+      "variations": [
+        {
+          "id": "economique",
+          "nom": "Budget Économique",
+          "depenses_mensuelles": [
+            {
+              "nom": "Provision mobilier/déco",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "1 200€/an - Renouvellement minimal, IKEA"
+            }
+          ],
+          "total_mensuel": 100
+        },
+        {
+          "id": "moderne",
+          "nom": "Budget Moderne",
+          "depenses_mensuelles": [
+            {
+              "nom": "Provision mobilier/déco",
+              "montant": 250,
+              "unite": "€/mois",
+              "note": "3 000€/an - Meubles de qualité, déco régulière"
+            }
+          ],
+          "total_mensuel": 250
+        },
+        {
+          "id": "haut_gamme",
+          "nom": "Budget Haut de Gamme",
+          "depenses_mensuelles": [
+            {
+              "nom": "Provision mobilier/déco",
+              "montant": 500,
+              "unite": "€/mois",
+              "note": "6 000€/an - Design, marques premium, architecte d'intérieur"
+            }
+          ],
+          "total_mensuel": 500
+        }
+      ]
+    },
+    {
+      "id": "moto",
+      "nom": "Moto",
+      "description": "Dépenses liées à la moto",
+      "variations": [
+        {
+          "id": "moto_125",
+          "nom": "Moto 125cc",
+          "exemple": "Yamaha MT-125, Honda CB125R",
+          "depenses_mensuelles": [
+            {
+              "nom": "Assurance",
+              "montant": 40,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Basé sur 500 km/mois"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 30,
+              "unite": "€/mois",
+              "note": "Provision annuelle répartie"
+            },
+            {
+              "nom": "Équipement moto",
+              "montant": 25,
+              "unite": "€/mois",
+              "note": "Casque, gants, vêtements"
+            }
+          ],
+          "total_mensuel": 145
+        },
+        {
+          "id": "moto_moyenne",
+          "nom": "Moto moyenne cylindrée",
+          "exemple": "500-800cc (Kawasaki Z650, Yamaha MT-07)",
+          "depenses_mensuelles": [
+            {
+              "nom": "Assurance",
+              "montant": 70,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 80,
+              "unite": "€/mois",
+              "note": "Basé sur 500 km/mois"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Provision annuelle répartie"
+            },
+            {
+              "nom": "Équipement moto",
+              "montant": 40,
+              "unite": "€/mois",
+              "note": "Équipement de qualité"
+            },
+            {
+              "nom": "Pneus",
+              "montant": 20,
+              "unite": "€/mois",
+              "note": "Provision changement"
+            }
+          ],
+          "total_mensuel": 260
+        },
+        {
+          "id": "moto_grosse",
+          "nom": "Grosse cylindrée",
+          "exemple": "+1000cc (BMW S1000RR, Ducati Panigale)",
+          "depenses_mensuelles": [
+            {
+              "nom": "Assurance",
+              "montant": 120,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 130,
+              "unite": "€/mois",
+              "note": "Basé sur 500 km/mois"
+            },
+            {
+              "nom": "Entretien/Réparations",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "Concession, pièces premium"
+            },
+            {
+              "nom": "Équipement moto premium",
+              "montant": 60,
+              "unite": "€/mois",
+              "note": "Équipement haut de gamme"
+            },
+            {
+              "nom": "Pneus sport",
+              "montant": 40,
+              "unite": "€/mois",
+              "note": "Changement fréquent"
+            },
+            {
+              "nom": "Circuit/Track days",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Provision sessions piste"
+            }
+          ],
+          "total_mensuel": 500
+        }
+      ]
+    },
+    {
+      "id": "yacht",
+      "nom": "Yacht",
+      "description": "Dépenses liées à la possession d'un yacht",
+      "variations": [
+        {
+          "id": "petit_yacht",
+          "nom": "Petit yacht (10-15m)",
+          "exemple": "Voilier ou petit bateau à moteur",
+          "depenses_mensuelles": [
+            {
+              "nom": "Place au port/Amarrage",
+              "montant": 400,
+              "unite": "€/mois",
+              "note": "Variable selon port et taille"
+            },
+            {
+              "nom": "Assurance",
+              "montant": 150,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Entretien/Maintenance",
+              "montant": 300,
+              "unite": "€/mois",
+              "note": "Antifouling, révisions, pièces"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 200,
+              "unite": "€/mois",
+              "note": "Variable selon usage"
+            },
+            {
+              "nom": "Hivernage",
+              "montant": 100,
+              "unite": "€/mois",
+              "note": "Provision annuelle répartie"
+            },
+            {
+              "nom": "Équipement/Sécurité",
+              "montant": 50,
+              "unite": "€/mois",
+              "note": "Gilets, fusées, matériel"
+            }
+          ],
+          "total_mensuel": 1200
+        },
+        {
+          "id": "yacht_moyen",
+          "nom": "Yacht moyen (15-25m)",
+          "exemple": "Yacht à moteur de luxe",
+          "depenses_mensuelles": [
+            {
+              "nom": "Place au port/Amarrage",
+              "montant": 1200,
+              "unite": "€/mois",
+              "note": "Port de plaisance premium"
+            },
+            {
+              "nom": "Assurance",
+              "montant": 500,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Entretien/Maintenance",
+              "montant": 1000,
+              "unite": "€/mois",
+              "note": "Entretien professionnel régulier"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 800,
+              "unite": "€/mois",
+              "note": "Usage modéré"
+            },
+            {
+              "nom": "Capitaine/Équipage occasionnel",
+              "montant": 600,
+              "unite": "€/mois",
+              "note": "Pour sorties et maintenance"
+            },
+            {
+              "nom": "Hivernage/Carénage",
+              "montant": 250,
+              "unite": "€/mois",
+              "note": "Provision annuelle"
+            },
+            {
+              "nom": "Équipement électronique",
+              "montant": 150,
+              "unite": "€/mois",
+              "note": "GPS, radar, mises à jour"
+            }
+          ],
+          "total_mensuel": 4500
+        },
+        {
+          "id": "mega_yacht",
+          "nom": "Méga yacht (25m+)",
+          "exemple": "Super yacht avec équipage permanent",
+          "depenses_mensuelles": [
+            {
+              "nom": "Place au port/Amarrage",
+              "montant": 3000,
+              "unite": "€/mois",
+              "note": "Marina de luxe (Monaco, Antibes, etc.)"
+            },
+            {
+              "nom": "Assurance",
+              "montant": 2000,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Entretien/Maintenance",
+              "montant": 3500,
+              "unite": "€/mois",
+              "note": "Équipe technique professionnelle"
+            },
+            {
+              "nom": "Carburant",
+              "montant": 2500,
+              "unite": "€/mois",
+              "note": "Consommation importante"
+            },
+            {
+              "nom": "Équipage permanent",
+              "montant": 8000,
+              "unite": "€/mois",
+              "note": "Capitaine + matelots + hôtesse"
+            },
+            {
+              "nom": "Chef cuisinier embarqué",
+              "montant": 3500,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Provisions/Ravitaillement",
+              "montant": 1500,
+              "unite": "€/mois"
+            },
+            {
+              "nom": "Licences/Certifications",
+              "montant": 500,
+              "unite": "€/mois",
+              "note": "Inspections, certifications maritimes"
+            },
+            {
+              "nom": "Équipement luxe/Jouets nautiques",
+              "montant": 1000,
+              "unite": "€/mois",
+              "note": "Jet-ski, paddle, équipement plongée"
+            }
+          ],
+          "total_mensuel": 25500
+        }
+      ]
+    },
+    {
+      "id": "services_personne",
+      "nom": "Services à la personne",
+      "description": "Personnel de maison et services personnalisés",
+      "variations": [
+        {
+          "id": "basique",
+          "nom": "Services Basiques",
+          "depenses_mensuelles": [
+            {
+              "nom": "Femme de ménage",
+              "montant": 180,
+              "unite": "€/mois",
+              "note": "2x par semaine, 3h"
+            },
+            {
+              "nom": "Repassage",
+              "montant": 80,
+              "unite": "€/mois",
+              "note": "1x par semaine"
+            }
+          ],
+          "total_mensuel": 260
+        },
+        {
+          "id": "confort",
+          "nom": "Services Confort",
+          "depenses_mensuelles": [
+            {
+              "nom": "Femme de ménage",
+              "montant": 400,
+              "unite": "€/mois",
+              "note": "4x par semaine, 4h"
+            },
+            {
+              "nom": "Repassage",
+              "montant": 120,
+              "unite": "€/mois",
+              "note": "2x par semaine"
+            },
+            {
+              "nom": "Cuisinier occasionnel",
+              "montant": 300,
+              "unite": "€/mois",
+              "note": "Préparation repas 2x par semaine"
+            },
+            {
+              "nom": "Chauffeur occasionnel",
+              "montant": 200,
+              "unite": "€/mois",
+              "note": "Pour événements spéciaux"
+            }
+          ],
+          "total_mensuel": 1020
+        },
+        {
+          "id": "luxe",
+          "nom": "Services de Luxe",
+          "depenses_mensuelles": [
+            {
+              "nom": "Gouvernante",
+              "montant": 2500,
+              "unite": "€/mois",
+              "note": "Temps plein, gestion de la maison"
+            },
+            {
+              "nom": "Chef cuisinier personnel",
+              "montant": 3000,
+              "unite": "€/mois",
+              "note": "5-6 jours par semaine"
+            },
+            {
+              "nom": "Chauffeur privé",
+              "montant": 2800,
+              "unite": "€/mois",
+              "note": "Temps plein"
+            },
+            {
+              "nom": "Personnel d'entretien",
+              "montant": 800,
+              "unite": "€/mois",
+              "note": "Équipe de ménage quotidienne"
+            },
+            {
+              "nom": "Majordome",
+              "montant": 3500,
+              "unite": "€/mois",
+              "note": "Gestion complète du personnel"
+            },
+            {
+              "nom": "Assistant personnel",
+              "montant": 2200,
+              "unite": "€/mois",
+              "note": "Gestion agenda, courses, organisation"
+            },
+            {
+              "nom": "Coach sportif personnel",
+              "montant": 800,
+              "unite": "€/mois",
+              "note": "3 séances par semaine à domicile"
+            },
+            {
+              "nom": "Nutritionniste personnel",
+              "montant": 400,
+              "unite": "€/mois",
+              "note": "Suivi et plan alimentaire"
+            }
+          ],
+          "total_mensuel": 16000
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "2.0",
+    "derniere_mise_a_jour": "2025-12-07",
+    "devise": "EUR",
+    "pays": "France",
+    "notes": "Montants approximatifs basés sur les coûts moyens en France. À adapter selon la région et les besoins spécifiques."
+  }
+}
